@@ -1,0 +1,6 @@
+@GestorAlquiler_HostAddress = http://localhost:5289
+
+GET {{GestorAlquiler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
